@@ -1,4 +1,4 @@
-Introduction to docker. Exploring:
+Introduction to docker.
 * Dockerfile
 * docker-compose.yaml
 * Docker swarm stack
