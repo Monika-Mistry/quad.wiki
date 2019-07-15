@@ -19,4 +19,4 @@ Push to the local registry:
 
 `docker stack deploy --compose-file docker-compose.yaml quadstack`
 
-_NOTE: Mongo-seed service should run once and only once_
+_NOTE: Mongo-seed service should run once and only once when the stack is first deployed_
