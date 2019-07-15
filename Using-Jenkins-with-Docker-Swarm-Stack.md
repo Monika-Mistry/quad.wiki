@@ -1,5 +1,5 @@
 ### Jenkins Installation
-Install Jenkins on your manager node. Some useful scripts to install docker and jenkins can be found [here](https://github.com/Monika-Mistry/scripts).
+Install Jenkins on your manager node. Some useful scripts to install docker and Jenkins can be found [here](https://github.com/Monika-Mistry/scripts).
 
 ### Jenkins Job
 Setting up a Jenkins job to update when there are any changes to server or client code:
