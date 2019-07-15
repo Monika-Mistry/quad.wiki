@@ -8,10 +8,19 @@
 
 `kubectl apply -f client/`
 
+`kubectl apply -f nginx/`
+
 
 ### Removing:
 
-`kubectl delete -f path/to/yaml`
+`kubectl delete -f mongo/`
+
+`kubectl delete -f server/`
+
+`kubectl delete -f client/`
+
+`kubectl delete -f nginx/`
+
 
 # Server
 
