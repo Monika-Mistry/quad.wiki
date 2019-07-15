@@ -1,3 +1,15 @@
+# Managing the Kubernetes
+
+### Starting a Kubernetes:
+`kubectl create -f path/to/yaml`
+
+### Updating a Kubernetes:
+`kubectl apply -f path/to/yaml`
+
+### Removing a Kubernetes:
+
+`kubectl delete -f path/to/yaml`
+
 # Server
 
 # Client
