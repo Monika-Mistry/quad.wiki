@@ -20,3 +20,9 @@ Push to the local registry:
 `docker stack deploy --compose-file docker-compose.yaml quadstack`
 
 _NOTE: Mongo-seed service should run once and only once when the stack is first deployed_
+
+### Taking down your docker swarm stack:
+
+`docker stack rm quadstack --rmi all`
+
+This will undeploy the stack and remove all the containers and images built for its' deployment.
