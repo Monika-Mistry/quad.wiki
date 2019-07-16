@@ -6,3 +6,4 @@ Welcome to the quad wiki!
 4. [Using Jenkins with Docker swarm stack](https://github.com/Monika-Mistry/quad/wiki/4.-Using-Jenkins-with-Docker-Swarm-Stack)
 5. [Setting up Kubernetes with Azure](https://github.com/Monika-Mistry/quad/wiki/5.-Setting-up-Kubernetes-with-Azure)
 6. [Deployment using Kubernetes](https://github.com/Monika-Mistry/quad/wiki/6.-Deployment-using-Kubernetes)
+7. [Using Jenkins with Kubernetes](https://github.com/Monika-Mistry/quad/wiki/7.-Using-Jenkins-with-Kubernetes)
